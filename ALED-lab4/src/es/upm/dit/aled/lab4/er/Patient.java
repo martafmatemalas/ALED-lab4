@@ -149,7 +149,12 @@ public class Patient extends Thread {
 	 */
 	@Override
 	public void run() {
-		// TODO
+		while(!protocol.isLasStep()){
+        attendedAtLocation();
+        advanceProtocol();
+        }
+        attendedAtLocation();
+        gui.removePatient(this);
 	}
 
 }
