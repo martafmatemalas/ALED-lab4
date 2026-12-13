@@ -115,6 +115,10 @@ public class Patient extends Thread {
 	public void setColor(Color color) {
 		this.color = color;
 	}
+	
+	public void setCyan() {
+		this.color = Color.CYAN;
+	}
 
 	/**
 	 * Adds a new Transfer at the end of the Patient's protocol.
